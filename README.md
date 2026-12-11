@@ -8,6 +8,8 @@ Council Assistant is a comprehensive data pipeline and search application that s
 
 ## Project History
 
+The earlier prototype (Streamlit pages, scraping and RAG notebooks, competition and go-to-market notes) is kept on the `archive/mvp-2025-05` branch. It has separate history from `main` and is not meant to be merged.
+
 ### Timeline
 
 **May 14, 2025** - Project inception
